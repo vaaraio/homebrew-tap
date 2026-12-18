@@ -3,8 +3,8 @@ class Vaara < Formula
 
   desc "Tamper-evident runtime evidence layer for AI agents"
   homepage "https://vaara.io"
-  url "https://files.pythonhosted.org/packages/a9/05/cd29d496097dfeada3c0cbc60789a0f2fdea3cbfb9da83ecbd807b7c41e0/vaara-2.17.0.tar.gz"
-  sha256 "351dac32f91f55ab8ee2ab9086e95e62e2e90a78b4647150f644a54316f4eb8b"
+  url "https://files.pythonhosted.org/packages/3d/26/c6c24c7b3aad5d84a89bea5d21c91b78b4ea2e824950336d8a084b9b7cbe/vaara-2.17.1.tar.gz"
+  sha256 "078ae833228aa9e251e9e9c5934a3a64bc31a256289fd6f88df025b36ee92f7d"
   license "AGPL-3.0-or-later"
 
   # cbor2 6 is a Rust extension with no pure-Python fallback.
